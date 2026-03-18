@@ -56,7 +56,7 @@ https://api.openweathermap.org
 ---
 
 
-## 👨‍💻 Author
+##  Author
 
 Abdul Aziz Patwary
 
